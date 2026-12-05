@@ -1,0 +1,14 @@
+list1=list(map(int,input().split()))
+list2=list(map(int,input().split()))
+set1=set(list1)
+set2=set(list2)
+un=set1|set2
+inter=set1&set2
+diff1=set1-set2
+diff2=set2-set1
+sym=set1^set2
+print("Union:",",".join(map(str,un)))
+print("Intersection:",",".join(map(str,inter)))
+print("A-B:",",".join(map(str,diff1)))
+print("B-A:",",".join(map(str,diff2)))
+print("Symmetric Difference:",",".join(map(str,sym)))
